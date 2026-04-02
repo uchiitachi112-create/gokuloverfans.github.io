@@ -1,0 +1,31 @@
+<!DOCTYPE html><html>
+<head>
+<title>GOKU LOVER</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial;background:#0b0b0b;color:white;text-align:center}
+header{padding:20px;font-size:30px;color:orange}
+.section{margin:20px;padding:20px;border:1px solid #444;border-radius:10px}
+button{padding:10px 20px;border:none;background:orange;color:black;border-radius:5px}
+</style>
+</head>
+<body>
+<header>🔥 GOKU LOVER 🔥</header><div class="section">
+<h2>📸 Pictures</h2>
+<p>Upload your Goku images here</p>
+<button>Coming Soon</button>
+</div><div class="section">
+<h2>🎥 Videos</h2>
+<p>Add your Goku videos</p>
+<button>Coming Soon</button>
+</div><div class="section">
+<h2>🔊 Audios</h2>
+<p>Add your Goku audios</p>
+<button>Coming Soon</button>
+</div><div class="section">
+<h2>🔒 Premium</h2>
+<p>1000+ 4K Content - Rs 500 (Lifetime)</p>
+<p>EasyPaisa: 03332962357</p>
+<p>Email: ffanime765@gmail.com</p>
+</div></body>
+</html>
